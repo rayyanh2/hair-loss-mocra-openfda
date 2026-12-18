@@ -1,0 +1,29 @@
+{
+ "seed": 2026,
+ "dictionary_sha256": "8c90d705513a8748d5f642f71f44734389760169a507d2477f08ba9bafc72145",
+ "frozen_on": "2026-11-05",
+ "names": 250,
+ "sample_sha256": "5127984adc35dd55bb7446dfcec48b15f570dd3cfea7211a4fb1f89d5a3e6efe",
+ "frame_names": 11099,
+ "frame_nontalc_mentions": 18791,
+ "categories": [
+  "deodorant",
+  "depilatory",
+  "eye_lash_brow",
+  "feminine_hygiene",
+  "fragrance",
+  "hair_care",
+  "hair_dye_bleach",
+  "hair_relaxer_straightener",
+  "lip",
+  "makeup",
+  "nail",
+  "oral",
+  "skin_care",
+  "skin_lightening",
+  "supplement_or_drug",
+  "talc_powder",
+  "tattoo_henna"
+ ],
+ "fallback": "unclassified"
+}
