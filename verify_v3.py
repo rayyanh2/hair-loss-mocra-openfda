@@ -255,7 +255,7 @@ claim('fixed_both', f'{f1(fb[0])} (95% CI, {f1(fb[1])}-{f1(fb[2])})', 'both excl
 claim('n_2003', sum(r['first'][:4] == '2003' for r in U), 'hair-care hair-loss reports received in 2003, off the figure')
 
 # Kappa: agreement, kappa and weights are recomputed here from the key and ratings. CIs come from kappa_validation.py, whose statistics are self-tested.
-RATED = os.path.join(HERE, 'review', 'kappa_ratings', 'kappa_reviewer_workbook_completed_molly_mishulin.xlsx')
+RATED = os.path.join(HERE, 'review', 'kappa_ratings', 'kappa_ratings.csv')  # the reviewer's ratings, exported without the reviewer's name
 if os.path.exists(RATED):
     spec = importlib.util.spec_from_file_location('kv', os.path.join(HERE, 'kappa_validation.py'))
     K = importlib.util.module_from_spec(spec)
@@ -294,7 +294,7 @@ out = os.path.join(HERE, 'out')
 with open(os.path.join(out, 'v3_record_ledger.csv'), 'w', newline='') as f:
     w = csv.writer(f)
     w.writerow('report_number first_received period report_type group age_present sex_present event_date_present suspect_products reactions'.split())
-    for r in sorted(U, key=lambda r: r['first']):
+    for r in sorted(U, key=lambda r: (r['first'], r['id'])):
         w.writerow([r['id'], r['first'], 'after' if r['late'] else 'before', r['type'], r['grp'], int(bool(r['age'])), int(bool(r['sex'])), int(bool(r['ev'])), '; '.join(r['sus']), '; '.join(sorted(set(r['pts'])))])
 with open(os.path.join(out, 'v3_number_ledger.csv'), 'w', newline='') as f:
     w = csv.writer(f)

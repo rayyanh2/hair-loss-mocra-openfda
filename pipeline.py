@@ -263,7 +263,8 @@ def main():
         urllib.request.urlretrieve(URL, ZIP)
     with zipfile.ZipFile(ZIP) as z:
         data = json.loads(z.read(z.namelist()[0]))
-    reports = data['results']
+    # Sorted so outputs do not depend on FDA's file order, which changes between re-exports.
+    reports = sorted(data['results'], key=lambda x: (x['initial_received_date'], x['report_number']))
     assert len(reports) == data['meta']['results']['total'], 'incomplete download: delete data/ and re-run'
     os.makedirs(OUT, exist_ok=True)
 
@@ -299,9 +300,10 @@ def main():
 
     # Table 2: what non-talc mandatory (MoCRA) reports contain.
     m = [r for r in rows if r['type'] in MANDATORY and not r['talc']]
-    t2 = [['reaction_group', k, c, pct(c, len(m))] for k, c in collections.Counter(g for r in m for g in r['groups']).most_common()]
-    t2 += [['reaction_pt', k, c, pct(c, len(m))] for k, c in collections.Counter(p for r in m for p in r['pts']).most_common(30)]
-    t2 += [['product_category', k, c, pct(c, len(m))] for k, c in collections.Counter(k for r in m for k in r['cats']).most_common()]
+    ranked = lambda c, n=None: sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[:n]  # ties broken by name, so reruns match
+    t2 = [['reaction_group', k, c, pct(c, len(m))] for k, c in ranked(collections.Counter(g for r in m for g in r['groups']))]
+    t2 += [['reaction_pt', k, c, pct(c, len(m))] for k, c in ranked(collections.Counter(p for r in m for p in r['pts']), 30)]
+    t2 += [['product_category', k, c, pct(c, len(m))] for k, c in ranked(collections.Counter(k for r in m for k in r['cats']))]
     write('table2_nontalc_mandatory_profile.csv', ['kind', 'name', 'reports', 'pct_of_nontalc_mandatory'], t2)
 
     # Table 3: hair-loss reports per year by brand (brand-surge timeline).
@@ -358,7 +360,7 @@ def main():
 
     # Every distinct (normalized) suspect product name with its category, for checking the dictionary.
     write('products_classified.csv', ['product_name_normalized', 'category', 'brand', 'reports'],
-          [[n, classify(n), brand(n), c] for n, c in mentions.most_common()])
+          [[n, classify(n), brand(n), c] for n, c in sorted(mentions.items(), key=lambda kv: (-kv[1], kv[0]))])
 
     nt_mentions = collections.Counter(classify(n) for r in bg for n in r['names'])
     mand = [r for r in rows if r['type'] in MANDATORY]

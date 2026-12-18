@@ -81,7 +81,7 @@ def interaction(name, x, y):
 
 
 with zipfile.ZipFile(P.ZIP) as z:
-    reports = json.loads(z.read(z.namelist()[0]))['results']
+    reports = sorted(json.loads(z.read(z.namelist()[0]))['results'], key=lambda x: (x['initial_received_date'], x['report_number']))  # file order varies between FDA re-exports
 rows = []
 for x in reports:
     names = sorted({P.norm(q.get('product_name', '')) for q in x.get('products', []) if q.get('role') != 'Concomitant'})
