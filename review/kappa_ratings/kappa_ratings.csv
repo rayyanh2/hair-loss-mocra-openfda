@@ -1,0 +1,251 @@
+id,product_name,human_category,notes
+KV-001,collagenesis hair care 3 step shampoo kit,hair_care,"Treatment kit; ""collagen"" 3-step shampoo routine"
+KV-002,optimum amla legend relaxer,hair_relaxer_straightener,
+KV-003,gentletreatment no lye conditioning creme relaxer system,hair_relaxer_straightener,
+KV-004,organix beauty pure simple brazilian keratin conditioner,hair_care,"Keratin-labelled conditioner, not a salon smoothing treatment"
+KV-005,wen hair cleaner,hair_care,WEN cleansing conditioner
+KV-006,arminex international cream,unclassified,"Arminex International sells both nail and skin products; ""cream"" alone is not enough"
+KV-007,brazilian blowout solution,hair_relaxer_straightener,
+KV-008,aveeno ultra calming foaming cleanser,skin_care,
+KV-009,grecian formula,hair_dye_bleach,Progressive gray-coverage hair color
+KV-010,almay intense i color purple amethyst,eye_lash_brow,Almay Intense i-Color eye makeup
+KV-011,beach babe texturizing sea salt spray,hair_care,
+KV-012,wen shampoo and conditioner winter vanilla mint,hair_care,
+KV-013,clairol professional beautiful collection advanced gray solution 4r mahogany red brown,hair_dye_bleach,
+KV-014,wen by chaz dean sweet almond mint conditioner,hair_care,
+KV-015,loreal paris superior preference 5 medium brown,hair_dye_bleach,
+KV-016,brazilian blowout keratin smooth,hair_relaxer_straightener,
+KV-017,suave pro rosmary mint shampoo,hair_care,
+KV-018,liquid keratin,hair_relaxer_straightener,Read as a keratin smoothing treatment; could also be a keratin protein serum (hair_care)
+KV-019,depakote,supplement_or_drug,Prescription drug (divalproex)
+KV-020,brazilian blowout acai straightener,hair_relaxer_straightener,
+KV-021,just for men,hair_dye_bleach,"Brand name only, but Just For Men is essentially a hair/beard color line"
+KV-022,bond ultimate crepe corrector ag con,skin_care,Crepe corrector = body skin firming cream
+KV-023,mastey teinture zero ammonia permanent color 6 0 6 3,hair_dye_bleach,
+KV-024,keratin complex nkst,hair_relaxer_straightener,NKST = Natural Keratin Smoothing Treatment
+KV-025,monat shampoo revitalizing,hair_care,
+KV-026,shu uemura color lustre conditioner,hair_care,"Color-care conditioner, not a dye"
+KV-027,chemical based henna,tattoo_henna,Read as black/chemical henna; could be a hair henna (hair_dye_bleach)
+KV-028,rainbow research henna rainbow henna,hair_dye_bleach,Rainbow Research henna is a hair color
+KV-029,not your mother s dry shampoo,hair_care,
+KV-030,just for men mustache beard darkest brown dye,hair_dye_bleach,
+KV-031,sellecca hair spa shampoo,hair_care,
+KV-032,devacurl the curl maker,hair_care,
+KV-033,mega hair hair extension,unclassified,Hair extensions are not one of the categories
+KV-034,ext energizing conditioner,hair_care,
+KV-035,devacurl bleave in curl plumper,hair_care,
+KV-036,alberto culver alberto v05 strengthening shampoo,hair_care,
+KV-037,secret whole body deodorant body spray peach vanilla blossom 3 5oz,deodorant,Whole-body deodorant spray; could be read as body mist (fragrance)
+KV-038,leaf and flower conditioner,hair_care,
+KV-039,olaplex numer 8,hair_care,Olaplex No. 8 bond moisture mask
+KV-040,wen cherry blossom shampoo and conditioner,hair_care,
+KV-041,eos 100 natural organic lip balm,lip,
+KV-042,clairol nice n easy hair color,hair_dye_bleach,
+KV-043,permanence illuminate,unclassified,"Could not identify ""Permanence Illuminate"""
+KV-044,garnier nutrisse 30 darkest brown,hair_dye_bleach,
+KV-045,keratin smoothing shampoo,hair_care,"Shampoo, not a salon smoothing treatment"
+KV-046,wen mint shampoo,hair_care,
+KV-047,devacurl one conditioner original,hair_care,
+KV-048,monat hydrate conditioner,hair_care,
+KV-049,just for men h55 real black,hair_dye_bleach,
+KV-050,revlon dark brown hair dye,hair_dye_bleach,
+KV-051,brazilian blowout zero,hair_relaxer_straightener,
+KV-052,just for men beard treatment color m35 medium brown,hair_dye_bleach,
+KV-053,loreal paris feria power reds r57 cherry crush,hair_dye_bleach,
+KV-054,coppola keratin complex smoothing treatment,hair_relaxer_straightener,
+KV-055,tanologist,skin_care,"Tanologist is a self-tanner; no tanning category, so skin_care"
+KV-056,revaleskin coffeeberry,skin_care,
+KV-057,magic sleek goldwell keratin smoothing tris sola true,hair_relaxer_straightener,
+KV-058,organics relaxer kit,hair_relaxer_straightener,
+KV-059,tweak 27 n84 eultra nourishing self cleansing hair treatment,hair_care,
+KV-060,tom s rapid relief sensitive,oral,Tom's of Maine Rapid Relief Sensitive toothpaste
+KV-061,eos lip balm with coconut milk,lip,
+KV-062,just for men beard coloring,hair_dye_bleach,
+KV-063,pravana vivids,hair_dye_bleach,Pravana Vivids semi-permanent hair color
+KV-064,brazilian blowout,hair_relaxer_straightener,
+KV-065,old spice shower bath liquid body wash base dry skin defense,skin_care,
+KV-066,pravana chromosilk,hair_dye_bleach,Pravana ChromaSilk hair color
+KV-067,biolage scalp sync calming shampoo,hair_care,
+KV-068,brazilian blowout acai professional,hair_relaxer_straightener,
+KV-069,lancome kohl in love eye pencil,eye_lash_brow,
+KV-070,hair factory deluxe black hair shampoo,hair_dye_bleach,"""Black hair shampoo"" products are dye-in-shampoo gray coverage"
+KV-071,phytorelaxer index 2 botanical b,hair_relaxer_straightener,
+KV-072,keratin complex,unclassified,Brand name only; Keratin Complex sells smoothing treatments and everyday shampoos
+KV-073,clear cell clarifying salicylic pads,skin_care,
+KV-074,olaplex n 4p,hair_care,Olaplex No. 4P purple toning shampoo
+KV-075,devacurl decadace conditioner,hair_care,
+KV-076,taste beauty brand flavored lip balm gloss,lip,
+KV-077,wen cucumber melon,hair_care,WEN cleansing conditioner scent
+KV-078,pacifica beauty kale detox face wash,skin_care,
+KV-079,viese grease prevent,unclassified,"Could not identify ""Viese Grease Prevent"""
+KV-080,garnier nutrisse ultra creme 50,hair_dye_bleach,
+KV-081,garnier whole blends apple and green tea shampoo,hair_care,
+KV-082,clairol nice n easy 3 brown black,hair_dye_bleach,
+KV-083,bed head dirty secret,hair_care,Bed Head Dirty Secret dry shampoo
+KV-084,pravana keratin fusion texture control,hair_relaxer_straightener,Pravana Keratin Fusion smoothing treatment
+KV-085,wen hair system,hair_care,
+KV-086,wen sweet almond mint styling creme guthy renker,hair_care,
+KV-087,ogx coconut curls conditioner,hair_care,
+KV-088,tresemme revitalize color shampoo,hair_care,"Color-care shampoo, not a dye"
+KV-089,clairol natural instincts hazelnut 20,hair_dye_bleach,
+KV-090,bigen easy color for women 1n natural black,hair_dye_bleach,
+KV-091,rodan and fields reverse,skin_lightening,R+F REVERSE is a brightening line aimed at dark spots; could be skin_care
+KV-092,moisturizing maque,unclassified,"""Maque/masque"" could be a hair or face mask"
+KV-093,strength brazilian blowout,hair_relaxer_straightener,
+KV-094,just for men beard mustache and sideburn,hair_dye_bleach,
+KV-095,just for men beard moustache,hair_dye_bleach,
+KV-096,not your mother s beach babe texturizing dry shampoo,hair_care,
+KV-097,unknown henna tattoo black,tattoo_henna,
+KV-098,nutrisse triple fruit oi,hair_dye_bleach,Nutrisse color kit (Triple Fruit Oil is in the kit)
+KV-099,palmer stretch mark lotion,skin_care,
+KV-100,african pride no lye relaxer system,hair_relaxer_straightener,
+KV-101,perm solution 2,hair_relaxer_straightener,Perm solution
+KV-102,drunk elephant c firma,skin_care,
+KV-103,skinshift vitamin c serum,skin_care,
+KV-104,wen shampoo lavender,hair_care,
+KV-105,monat intensive repair system,hair_care,
+KV-106,wen pomegranite shampoo,hair_care,
+KV-107,clairol bleaching creme,hair_dye_bleach,
+KV-108,garnier nutrisse light golden brown,hair_dye_bleach,
+KV-109,revita eye cream,eye_lash_brow,
+KV-110,goldwell hair colorant,hair_dye_bleach,
+KV-111,nair shower power cream max with argan oil,depilatory,
+KV-112,unilever clear nourish scalp strengthen hair,hair_care,
+KV-113,garnier olia darkest brown 3 0,hair_dye_bleach,
+KV-114,just for men mustache and beard color,hair_dye_bleach,
+KV-115,nail gel manicure,nail,
+KV-116,wen lavendar,hair_care,
+KV-117,milk magnesium,supplement_or_drug,Milk of magnesia (OTC laxative/antacid); sometimes used off-label as a face primer
+KV-118,renewed hope in a jar,skin_care,Philosophy moisturizer
+KV-119,devacurl no poo original conditioner cleaner,hair_care,
+KV-120,clairol natural instincts light golden brown,hair_dye_bleach,
+KV-121,l oreal noir permanant hair color,hair_dye_bleach,
+KV-122,profectiv relaxer refresh anti damage no lye relaxer plus color all,hair_relaxer_straightener,Relaxer kit that also includes color
+KV-123,raw curls organic conditioner,hair_care,
+KV-124,dove beauty between washes volume dry shampoo,hair_care,
+KV-125,just for men mustache and beard jet black,hair_dye_bleach,
+KV-126,wen deluxe kit,hair_care,
+KV-127,sunscreen,skin_care,
+KV-128,salon pro 30 sec super hair bond glue,unclassified,Hair extension bonding glue; none of the categories fit
+KV-129,just for men mustache and beard,hair_dye_bleach,
+KV-130,loreal paris men expert one twist real black,hair_dye_bleach,
+KV-131,just for men mustache beard med dark brown,hair_dye_bleach,
+KV-132,brazilian blowout acai professional smoothing solution brazilian blowout,hair_relaxer_straightener,
+KV-133,aussie 3 minute miracle moist detangling deep conditioner,hair_care,
+KV-134,keratin complex smoothing treatment,hair_relaxer_straightener,
+KV-135,keratin express treatment,hair_relaxer_straightener,
+KV-136,eos strawberry lip balm,lip,
+KV-137,suave,unclassified,"Brand name only; Suave sells hair, skin and deodorant products"
+KV-138,eos the hero extra dry lip balm treatment,lip,
+KV-139,colour pop so juicy plumping gloss,lip,
+KV-140,coppola keratin treatment,hair_relaxer_straightener,
+KV-141,pop beauty plump pout,lip,
+KV-142,l oreal paris infallible 3 second setting mist,makeup,Makeup setting spray
+KV-143,garnier nutrisse ultra color caramelo blonde lc3 tres leches,hair_dye_bleach,
+KV-144,devacurl zero lather conditioner,hair_care,
+KV-145,asma henna,unclassified,Henna brand not identified; could be hair henna or body-art henna
+KV-146,l oreal paris b61 hi lift cool brown feria,hair_dye_bleach,
+KV-147,magic razorless cream shave,depilatory,
+KV-148,wella color charm permanent creme 1n black,hair_dye_bleach,
+KV-149,splat bleach,hair_dye_bleach,
+KV-150,lubriderm sensitive skin therapy lotion,skin_care,
+KV-151,ssc dark lovely triple nourished silkening relaxer,hair_relaxer_straightener,
+KV-152,clairol natural instincts midnight neutral black 36 no ammonia colorant 36,hair_dye_bleach,
+KV-153,monat black shampoo 2 n 1,hair_care,
+KV-154,lilash purified eyelash serum,eye_lash_brow,
+KV-155,rodan and fields reverse brightening regimen,skin_lightening,Brightening regimen for dark spots; could be skin_care
+KV-156,just for men mustache beard,hair_dye_bleach,
+KV-157,keratin complex express,hair_relaxer_straightener,
+KV-158,aveeno baby soothing relief creamy wash,skin_care,
+KV-159,brazilian blow out,hair_relaxer_straightener,
+KV-160,monat smoothing deep condiotioner,hair_care,
+KV-161,tresemme shampoo keratin repair 28oz,hair_care,
+KV-162,matrix biolage color last conditioner,hair_care,
+KV-163,wen 613 treatment mists,hair_care,
+KV-164,retinol cream,skin_care,
+KV-165,devacurl lowpoo,hair_care,
+KV-166,brazillian blowout,hair_relaxer_straightener,
+KV-167,loreal paris superior preference 9bb lightest beige blonde,hair_dye_bleach,
+KV-168,desert dreams dream duo hyaluronic acid,skin_care,
+KV-169,loreal paris superior preference 4sm dark soft mahogany br,hair_dye_bleach,
+KV-170,wen mandarin italian fig restora,hair_care,
+KV-171,mbr medical beauty research the best neck bust pure perfection 100,skin_care,
+KV-172,tresemme keratin smooth 7 day smooth system,hair_care,"At-home in-shower system, not a salon treatment; could be read as hair_relaxer_straightener"
+KV-173,wen 6 thirteen 350 ml,hair_care,
+KV-174,redken acidic bonding concentrate,hair_care,
+KV-175,micro dermabrasion paste,skin_care,
+KV-176,monday smooth conditioner,hair_care,
+KV-177,aussie hair treatments miracle curls protect,hair_care,
+KV-178,global keratin proline,hair_relaxer_straightener,Read as Global Keratin smoothing treatment
+KV-179,eos lip balm sunset strip melon mai tai eos lip balm sweet mint,lip,
+KV-180,pravana chromosilk vivids blue,hair_dye_bleach,
+KV-181,madison reed milano brown 5nac dark chocolate brown,hair_dye_bleach,
+KV-182,onyx professional callus erasing booties,skin_care,Foot peel/callus treatment
+KV-183,hawaiian silk no lye relaxer,hair_relaxer_straightener,
+KV-184,ogx renewing argan oil of morocco shampoo,hair_care,
+KV-185,re moist intense hair treatment,hair_care,
+KV-186,arbonne intelligence counter spot essence,skin_lightening,Dark-spot essence; could be skin_care
+KV-187,rainbow henna persian medium brown chestnut,hair_dye_bleach,
+KV-188,the original olaplex hair perfector no 3,hair_care,
+KV-189,cvs scented baby wipes 140 wipes,skin_care,Baby wipes
+KV-190,olaplex conditioner 5,hair_care,
+KV-191,devacurl spray,hair_care,
+KV-192,clairol professional beautiful collection advanced gray solution 1a midnight black,hair_dye_bleach,
+KV-193,eos summer fruit lip balm,lip,
+KV-194,monat heat protectant,hair_care,
+KV-195,wen mist conditioning,hair_care,
+KV-196,garnier pure clean conditioner,hair_care,
+KV-197,ext revitalzing cleanser,hair_care,
+KV-198,aveeno oat milk blend leave in milk daily,hair_care,
+KV-199,redken acidic color gloss conditioner,hair_care,"Gloss conditioner, not a dye"
+KV-200,acai professional brazilian blowout solution,hair_relaxer_straightener,
+KV-201,monat perfectly platinum shampoo,hair_care,"Purple toning shampoo, not a dye"
+KV-202,neutrogena deep moisture night cream,skin_care,
+KV-203,ogx coconut oil conditioner damage and remedy,hair_care,
+KV-204,lancome primordial cell defense,skin_care,
+KV-205,brazillian blowout smoothing system,hair_relaxer_straightener,
+KV-206,queen bee naturals cbd queen,skin_care,Queen Bee Naturals is a CBD soap/body care line
+KV-207,cocochoco brazilian keratin,hair_relaxer_straightener,
+KV-208,wen by chaz dean sweet almond mint cleasing conditioner,hair_care,
+KV-209,losartan,supplement_or_drug,Prescription drug (antihypertensive)
+KV-210,brazilian blowout aai professional,hair_relaxer_straightener,
+KV-211,devacurl heaven in hair,hair_care,
+KV-212,matrix food for soft conditioner,hair_care,
+KV-213,j strickland african gold no lye conditioning relaxer kit no lye liquid activator,hair_relaxer_straightener,
+KV-214,sesame street baby wash lightly scented,skin_care,
+KV-215,soft and beautiful childrens perm,hair_relaxer_straightener,Children's relaxer/perm
+KV-216,fair and white products,skin_lightening,
+KV-217,brazilian blowout acai professional smoothing solution,hair_relaxer_straightener,
+KV-218,pure natural brown organic cream squid ink treatment color 1 and 2,hair_dye_bleach,
+KV-219,devacurl high shine,hair_care,
+KV-220,parent s choice fragrance free baby wipes 100 count,skin_care,Baby wipes
+KV-221,nutrisse 452 chocolate cherry,hair_dye_bleach,
+KV-222,salon pro glue remover shampoo,hair_care,Shampoo for removing extension bonding glue
+KV-223,wen fall ginger pumpkin,hair_care,
+KV-224,natura keratin,hair_relaxer_straightener,Read as a keratin smoothing treatment
+KV-225,aveeno baby calming comfort lotion cream,skin_care,
+KV-226,menthol gold bond talc free original strength body powder,talc_powder,Talc-free body powder; category covers powders of the kind historically made with talc
+KV-227,dove beauty bar with moisturizing cream,skin_care,
+KV-228,dr bronners 18 in l hemp lavender pure castille soap,skin_care,
+KV-229,kerazon brazilian keratin treatment,hair_relaxer_straightener,
+KV-230,just for men beard dye,hair_dye_bleach,
+KV-231,clairol professional beautiful collection shade b22d level 1,hair_dye_bleach,
+KV-232,revlon realistic professional conditioning creme relaxer mild red,hair_relaxer_straightener,
+KV-233,loreal paris excellence crme 5ab mocha ash brown,hair_dye_bleach,
+KV-234,devacurl supercream coconut curl styler define control,hair_care,
+KV-235,olaplex no 5,hair_care,
+KV-236,ogx hair care unspecified ogx hair care unspecified unknown,hair_care,
+KV-237,softee herbal gro,hair_care,
+KV-238,bed head dry shampoo,hair_care,
+KV-239,smartly liquid hand soap smeels like summertime,skin_care,
+KV-240,pantene ice shine shampoo,hair_care,
+KV-241,vaseline intensive care cocoa radiant body gel oil,skin_care,
+KV-242,wen hair shampoo and conditioner,hair_care,
+KV-243,ssc care free curl cold wave chemical rearranger,hair_relaxer_straightener,Curl/texturizer (chemical rearranger)
+KV-244,old spice swagger spice body wash,skin_care,
+KV-245,johnsons baby baby wash unspecified,skin_care,
+KV-246,keratin express blow out,hair_relaxer_straightener,
+KV-247,monat volume spray,hair_care,
+KV-248,madison reed color fire,hair_dye_bleach,Madison Reed is primarily a hair color brand
+KV-249,it s some kind of dye i asked her to send me a picture of it she never,unclassified,"Description only says ""some kind of dye""; type of dye unknown"
+KV-250,goldwell keratin smoothing,hair_relaxer_straightener,
