@@ -1,0 +1,19 @@
+dictionary \ human,deodorant,depilatory,eye_lash_brow,fragrance,hair_care,hair_dye_bleach,hair_relaxer_straightener,lip,makeup,nail,oral,skin_care,skin_lightening,supplement_or_drug,talc_powder,tattoo_henna,unclassified,total
+deodorant,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+depilatory,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+eye_lash_brow,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+fragrance,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+hair_care,0,0,0,0,82,1,0,0,0,0,0,0,0,0,0,0,3,86
+hair_dye_bleach,0,0,0,0,0,50,1,0,0,0,0,0,0,0,0,1,2,54
+hair_relaxer_straightener,0,0,0,0,0,0,40,0,0,0,0,0,0,0,0,0,1,41
+lip,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,7
+makeup,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+nail,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+oral,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+skin_care,0,0,0,0,1,0,0,0,0,0,0,19,0,0,0,0,2,22
+skin_lightening,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+supplement_or_drug,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+talc_powder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+tattoo_henna,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,2
+unclassified,0,0,2,0,1,1,1,2,1,0,1,12,4,3,0,0,2,30
+total,1,2,4,0,84,53,42,9,1,1,1,32,4,3,1,2,10,250
