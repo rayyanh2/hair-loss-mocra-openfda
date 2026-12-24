@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Hair loss reports for hair-care products in FDA cosmetic adverse event data: analysis code and dictionary validation"
-version: 1.0.0
+version: 1.0.1
 license: MIT
 repository-code: "https://github.com/rayyanh2/hair-loss-mocra-openfda"
 keywords:

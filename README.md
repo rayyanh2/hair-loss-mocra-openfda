@@ -1,6 +1,6 @@
 # Hair Loss Reports for Hair-Care Products in FDA Cosmetic Adverse Event Data
 
-Code, data snapshot and dictionary validation for a research letter: *Completeness and Concentration of Hair Loss Reports for Hair Care Products After Mandatory Cosmetic Adverse Event Reporting in the US* (Hassan, Mishulin, Raut, Nasir). The letter is not yet published.
+Code, data snapshot and dictionary validation for a research letter: *Hair Loss Reports Associated With Hair Care Products Before and After Mandatory FDA Reporting* (Hassan, Mishulin, Raut, Nasir). The letter is not yet published.
 
 Everything runs on Python 3.9 or later with the standard library only.
 
@@ -24,7 +24,7 @@ python3 -I kappa_validation.py review/kappa_ratings/kappa_ratings.csv
 
 | Script | What it does |
 |---|---|
-| `pipeline.py` | Classifies products and reactions, builds the tables and the figure. Writes to `out/` |
+| `pipeline.py` | Classifies products and reactions, builds the tables and the figure. Writes to `out/`. `figure/` holds a rendered copy of the figure |
 | `audit.py` | Recounts from the raw records, and runs the sensitivity, duplicate, L'Oréal and missing-data checks |
 | `verify_v3.py` | Recomputes every number reported in the letter from the raw records. Writes `out/v3_number_ledger.csv`, plus a record-level ledger of the 4013 hair-care hair-loss reports. Add `--api` to spot-check records against the live openFDA API |
 | `kappa_validation.py` | Scores the human classification review against the frozen dictionary. `--selftest` checks the statistics |
@@ -56,13 +56,17 @@ The product dictionary in `pipeline.py` was frozen on November 5, 2026, before h
 
 Result: 207 of 250 names agreed (82.8%), Cohen κ = 0.78 (95% CI, 0.74-0.82). Weighted to stratum sizes, agreement was 78.2%. `kappa_validation.py` stops if the dictionary has changed since the key was frozen.
 
-## Earlier version
+## Versions
+
+**1.0.1** (December 24, 2026): panel A of the figure is a line graph instead of stacked bars, to follow the journal's figure rules. The data, dictionary, tables and every reported number are the same as in 1.0.0.
+
+**1.0.0** (December 18, 2026): first release.
 
 `archive_v2/pipeline_v2.py` is the version-2 analysis, before the dictionary was corrected.
 
 ## AI assistance
 
-The analysis code was written with Claude Opus 5.5 (Anthropic). The authors reviewed and verified the code and its outputs.
+The analysis code was written with Claude Opus 5.5 and Claude Opus 5.6 (Anthropic). The authors reviewed and verified the code and its outputs.
 
 ## Citation
 

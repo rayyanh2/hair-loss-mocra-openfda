@@ -147,8 +147,8 @@ def write_ror(name, t):
 
 
 def figure1_svg(t6, no_age):
-    """Figure 1 for print (vector, Arial, 7 x 5 in): A, hair-care hair-loss reports by year stacked by brand group;
-    B, share of each year's reports labeled expedited and share with no age. 2025 is partial (data end Aug 29) and hatched."""
+    """Figure 1 for print (vector, Arial, 7 x 5 in): A, hair-care hair-loss reports by year, one line per brand group
+    (JAMA does not take stacked bars); B, share of each year's reports labeled expedited and share with no age. 2025 is partial (data end Aug 29)."""
     n, mand = collections.Counter(), collections.Counter()
     for (y, g, t), c in t6.items():
         if y >= '2004':
@@ -156,47 +156,44 @@ def figure1_svg(t6, no_age):
             mand[int(y)] += c * (t in MANDATORY)
     years = range(2004, max(y for y, _ in n) + 1)
     peak = {g: max(years, key=lambda y: n[y, g]) for _, g in n}
-    order = sorted(peak, key=lambda g: -1 if g == 'loreal_group' else 9999 if g == 'other' else peak[g])
+    order = sorted(peak, key=lambda g: 9999 if g == 'loreal_group' else -1 if g == 'other' else peak[g])  # drawing order: L'Oreal on top
     W, H, L, R, T, B, T2, B2 = 504, 360, 44, 496, 40, 216, 250, 326  # page, panel A and panel B boxes, in points
     tot = lambda y: sum(n[y, g] for g in order)
-    ymax = math.ceil(max(map(tot, years)) / 400) * 400
+    ymax = math.ceil(max(n.values()) / 400) * 400
     band = (R - L) / len(years)
     bw = band * .7
     X = lambda y: L + (y - years[0]) * band + (band - bw) / 2
     Y = lambda v: B - v / ymax * (B - T)
-    fill = {'loreal_group': '#2a78d6', 'other': '#c9c8c2'}  # one highlighted group, single brands in slot 2, the rest neutral
-    label = {'wen': 'WEN', 'monat': 'Monat', 'devacurl': 'DevaCurl', 'olaplex': 'Olaplex', 'ogx': 'OGX'}
+    # Group: (color, legend text, legend x offset). WEN, Monat and DevaCurl, whose lines cross, are distinguishable with any color vision.
+    style = {'loreal_group': ('#257de0', 'L’Oréal-owned brands', 0), 'wen': ('#f47230', 'WEN', 104), 'monat': ('#00b894', 'Monat', 144),
+             'devacurl': ('#6a4ce2', 'DevaCurl', 187), 'ogx': ('#008a17', 'OGX', 240), 'olaplex': ('#ee7fac', 'Olaplex', 278),
+             'other': ('#8a8a86', 'Other hair-care products', 328)}
+    # Peak labels: (text anchor, x shift, extra height) keep them clear of neighboring lines.
+    label = {'wen': ('middle', 0, 0), 'monat': ('middle', 0, 0), 'devacurl': ('middle', 0, 0), 'ogx': ('start', -1, 0), 'olaplex': ('end', 3, 9)}
     mx = L + (2024 - years[0]) * band
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}pt" height="{H}pt" viewBox="0 0 {W} {H}" font-family="Arial" font-size="8">',
-         '<defs><pattern id="partial" width="3.5" height="3.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
-         '<rect width="1.3" height="3.5" fill="white"/></pattern></defs>',
          f'<rect x="{mx:.1f}" y="{T}" width="{R - mx:.1f}" height="{B2 - T}" fill="#efefef"/>',
          f'<text x="0" y="{T - 6}" font-size="10" font-weight="bold">A</text><text x="0" y="{T2 - 6}" font-size="10" font-weight="bold">B</text>',
          f'<text x="{(mx + R) / 2:.1f}" y="{T + 10}" text-anchor="middle">Mandatory</text>'
-         f'<text x="{(mx + R) / 2:.1f}" y="{T + 19}" text-anchor="middle">reporting</text>'
-         f'<text x="{(mx + R) / 2:.1f}" y="{T + 33}" text-anchor="middle">2025 (hatched):</text>'
-         f'<text x="{(mx + R) / 2:.1f}" y="{T + 42}" text-anchor="middle">Jan-Aug only</text>']
+         f'<text x="{(mx + R) / 2:.1f}" y="{T + 19}" text-anchor="middle">reporting</text>']
     for v in range(0, ymax + 1, 400):
         s.append(f'<line x1="{L}" x2="{R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="#bfbfbf" stroke-width=".5"/>'
-                 f'<text x="{L - 4}" y="{Y(v) + 3:.1f}" text-anchor="end">{v:,}</text>')
+                 f'<text x="{L - 4}" y="{Y(v) + 3:.1f}" text-anchor="end">{v}</text>')
     for y in years:
-        base = 0
-        for g in order:
-            if n[y, g]:
-                s.append(f'<rect x="{X(y):.1f}" y="{Y(base + n[y, g]):.1f}" width="{bw:.1f}" height="{Y(base) - Y(base + n[y, g]):.1f}" '
-                         f'fill="{fill.get(g, "#eb6834")}" stroke="white" stroke-width=".4"/>')
-                base += n[y, g]
-        if y == years[-1]:
-            s.append(f'<rect x="{X(y):.1f}" y="{Y(tot(y)):.1f}" width="{bw:.1f}" height="{Y(0) - Y(tot(y)):.1f}" fill="url(#partial)"/>')
         if y % 2 == 0 or y == years[-1]:
             s.append(f'<text x="{X(y) + bw / 2:.1f}" y="{B2 + 11}" text-anchor="middle">{y}</text>')
+    s.append(f'<text x="{X(years[-1]) + bw / 2:.1f}" y="{B2 + 20}" text-anchor="middle">Jan-Aug</text>')
+    for g in order:
+        pts = ' '.join(f'{X(y) + bw / 2:.1f},{Y(n[y, g]):.1f}' for y in years)
+        s.append(f'<polyline points="{pts}" fill="none" stroke="{style[g][0]}" stroke-width="{2 if g == "loreal_group" else 1.4}" stroke-linejoin="round"/>')
     for g in [g for g in label if g in peak]:
-        x, top = X(peak[g]) + bw / 2, Y(tot(peak[g]))
-        s.append(f'<text x="{x:.1f}" y="{top - 12:.1f}" text-anchor="middle">{label[g]}</text>'
-                 f'<text x="{x:.1f}" y="{top - 3:.1f}" text-anchor="middle" font-weight="bold">{n[peak[g], g]:,}</text>')
-    for i, (color, text) in enumerate([('#2a78d6', 'L’Oréal-owned brands'), ('#eb6834', 'Single brands, labeled at peak'),
-                                       ('#c9c8c2', 'Other hair-care products')]):
-        s.append(f'<rect x="{L + i * 150}" y="8" width="8" height="8" fill="{color}"/><text x="{L + i * 150 + 12}" y="15">{text}</text>')
+        (anchor, dx, up), x, top = label[g], X(peak[g]) + bw / 2, Y(n[peak[g], g])
+        s.append(f'<circle cx="{x:.1f}" cy="{top:.1f}" r="2.2" fill="{style[g][0]}" stroke="white" stroke-width=".6"/>'
+                 f'<text x="{x + dx:.1f}" y="{top - 14 - up:.1f}" text-anchor="{anchor}">{style[g][1]}</text>'
+                 f'<text x="{x + dx:.1f}" y="{top - 5 - up:.1f}" text-anchor="{anchor}" font-weight="bold">{n[peak[g], g]}</text>')
+    for g, (color, text, dx) in style.items():
+        s.append(f'<line x1="{L + dx}" x2="{L + dx + 10}" y1="12" y2="12" stroke="{color}" stroke-width="{2 if g == "loreal_group" else 1.4}"/>'
+                 f'<text x="{L + dx + 13}" y="15">{text}</text>')
     # Panel B: share of each year's reports labeled expedited, and share with no age (years with 10+ reports).
     Y2 = lambda p: B2 - p / 100 * (B2 - T2)
     share = {y: 100 * mand[y] / tot(y) for y in years}
